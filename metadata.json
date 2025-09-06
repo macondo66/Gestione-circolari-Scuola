@@ -1,0 +1,5 @@
+{
+  "name": "School Circulars Automator",
+  "description": "An application that uses AI to extract, summarize, and organize data from school circulars, preparing it for easy entry into a spreadsheet.",
+  "requestFramePermissions": []
+}
